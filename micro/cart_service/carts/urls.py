@@ -1,0 +1,7 @@
+# carts/urls.py
+from django.urls import path
+from .views import AddToCartView
+
+urlpatterns = [
+    path("cart/add/", AddToCartView.as_view()),
+]
